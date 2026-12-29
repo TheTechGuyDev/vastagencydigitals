@@ -1,0 +1,826 @@
+{
+  "site": {
+    "name": "Vast Agency Digitals",
+    "url": "https://vastagencydigitals.com.ng",
+    "tagline": "Websites, apps and hosting that build lasting impressions.",
+    "phone": "+234 701 180 3036",
+    "whatsapp": "2347011803036",
+    "whatsappText": "Hi Vast Agency, I would like to talk about a project",
+    "email": "info@vastagencydigitals.com.ng",
+    "address": "Lagos, Nigeria",
+    "show": {
+      "phone": true,
+      "email": true,
+      "address": true,
+      "social": false
+    },
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "linkedin": "",
+      "twitter": "",
+      "youtube": "",
+      "tiktok": ""
+    },
+    "colors": {
+      "ink": "#06281c",
+      "green": "#0a7548",
+      "leaf": "#e3f3ea",
+      "yellow": "#ffc72c"
+    },
+    "logoLight": "logo-white.png",
+    "logoDark": "logo.png",
+    "icon": "icon.png",
+    "share": "schatzapp",
+    "clientArea": {
+      "text": "Client Area",
+      "url": "https://hosting.vastagencydigitals.com.ng/login.html"
+    },
+    "footer": {
+      "columns": [
+        {
+          "title": "Services",
+          "links": [
+            {
+              "label": "Websites",
+              "page": "services"
+            },
+            {
+              "label": "Web apps and SaaS",
+              "page": "services"
+            },
+            {
+              "label": "Mobile apps",
+              "page": "services"
+            },
+            {
+              "label": "Branding and design",
+              "page": "services"
+            },
+            {
+              "label": "Web hosting",
+              "url": "https://hosting.vastagencydigitals.com.ng"
+            }
+          ]
+        },
+        {
+          "title": "Company",
+          "links": [
+            {
+              "label": "Projects",
+              "page": "project"
+            },
+            {
+              "label": "Pricing",
+              "page": "pricing"
+            },
+            {
+              "label": "About Us",
+              "page": "about-us"
+            },
+            {
+              "label": "Contact Us",
+              "page": "contact-us"
+            }
+          ]
+        }
+      ],
+      "contact": true,
+      "contactTitle": "Contact",
+      "copyright": "© {year} Vast Agency Digitals. All rights reserved."
+    },
+    "missing": {
+      "title": "This page is not here",
+      "text": "It may have moved when the website was rebuilt.",
+      "button": "Go to the home page"
+    }
+  },
+  "projects": [
+    {
+      "id": "schatzapp",
+      "name": "SchatzApp",
+      "type": "Mobile apps",
+      "area": "Fintech / Social",
+      "kind": "Mobile app + Admin dashboard",
+      "text": "One app that combines private messaging with a digital wallet, so users can chat, send value, and pay for everyday services without switching apps.",
+      "points": [
+        "Phone number + OTP sign-in",
+        "1:1 and group chat with media and voice notes",
+        "Digital wallet with live balance and FX conversion",
+        "Airtime, data, and international gift cards",
+        "Role-based admin dashboard"
+      ],
+      "stack": "FlutterFlow, Supabase, Firebase, Twilio, Reloadly, Agora",
+      "link": "https://schatzapp.com",
+      "image": "schatzapp"
+    },
+    {
+      "id": "credence-design-build",
+      "name": "Credence Design Build",
+      "type": "Websites",
+      "area": "Construction / Real estate",
+      "kind": "Website + Admin, Canada",
+      "text": "A design-build firm needed its hacked WordPress site replaced with something fast, secure and easy to update.",
+      "points": [
+        "All 12 pages rebuilt from scratch",
+        "Admin with live preview for text, photos, pages and projects",
+        "Drawing-to-design comparison slider",
+        "Contact form delivered to the client’s inbox"
+      ],
+      "stack": "HTML, CSS, JavaScript, PHP, GitHub Actions",
+      "link": "https://credencedesignbuild.ca",
+      "image": "credence-design-build"
+    },
+    {
+      "id": "credencehub",
+      "name": "CredenceHub",
+      "type": "Web apps",
+      "area": "Real estate / Proptech",
+      "kind": "Web SaaS, Canada and USA",
+      "text": "Real estate investors, developers, and builders were analysing deals and construction costs across scattered spreadsheets.",
+      "points": [
+        "Deal analysis across 5 investment strategies",
+        "Construction cost estimator with breakdowns",
+        "Project management with budgets and activity logs",
+        "9 modules, 10+ export types, 17 cities covered"
+      ],
+      "stack": "Python, Flask, SQLAlchemy, PostgreSQL, Railway",
+      "link": "https://credenceconsulting.ca",
+      "image": "credencehub"
+    },
+    {
+      "id": "vast-school",
+      "name": "Vast School",
+      "type": "Web apps",
+      "area": "Edtech",
+      "kind": "Multi-tenant Web SaaS (PWA)",
+      "text": "Schools needed an affordable all-in-one management system, and the platform owner needed to onboard, bill, and manage many schools from one place.",
+      "points": [
+        "Each school gets its own dashboard and unique ID",
+        "Subscriptions, plans, module access, and invoices",
+        "Revenue analytics and recurring billing",
+        "Sales agent system with commissions and assessments",
+        "Installable PWA, light and dark mode"
+      ],
+      "stack": "HTML, CSS, JavaScript, Supabase, Vercel, Paystack, Resend",
+      "link": "https://vastschool.vercel.app",
+      "image": "vast-school"
+    },
+    {
+      "id": "innovate-and-flourish",
+      "name": "Innovate & Flourish",
+      "type": "Websites",
+      "area": "Business consulting",
+      "kind": "Website + Admin",
+      "text": "A consulting firm’s website had gone down. We recovered the content, redesigned it around the brand and put it back online.",
+      "points": [
+        "All 10 pages recovered and redesigned",
+        "Online booking with Calendly",
+        "Admin with live preview, history and restore",
+        "A design drawn from the shapes in the logo"
+      ],
+      "stack": "HTML, CSS, JavaScript, PHP, GitHub Actions",
+      "link": "https://innovateandflourish.com",
+      "image": "innovate-and-flourish"
+    },
+    {
+      "id": "kings-chat",
+      "name": "Kings Chat",
+      "type": "Mobile apps",
+      "area": "Privacy / Communication",
+      "kind": "Mobile app (iOS, Android), client in Germany",
+      "text": "A chat app where nothing is stored and nothing can leak: no usernames, no phone numbers, no history.",
+      "points": [
+        "In-person QR code pairing",
+        "Messages that self-destruct on read",
+        "Channel address rotates after every read",
+        "Passcode-protected device identity",
+        "Privacy-safe push notifications"
+      ],
+      "stack": "FlutterFlow, Supabase (Realtime, Storage), Custom Dart",
+      "link": "",
+      "image": "kings-chat"
+    },
+    {
+      "id": "shifty",
+      "name": "Shifty",
+      "type": "Mobile apps",
+      "area": "On-demand home services",
+      "kind": "Mobile app + Admin control centre",
+      "text": "Connect customers who need home services with verified professionals, and give operators full control over dispatch, pricing, and payouts.",
+      "points": [
+        "Customer app built from a 50+ screen Figma design",
+        "Role-based sign-up for customers and professionals",
+        "Live dispatch, bookings, schedule, and live map",
+        "Professional verification, pricing, and promos",
+        "Transactions, commissions, and payouts"
+      ],
+      "stack": "Flutter, Supabase",
+      "link": "",
+      "image": "shifty"
+    },
+    {
+      "id": "the-credence-group",
+      "name": "The Credence Group",
+      "type": "Websites",
+      "area": "Investment holding",
+      "kind": "Website + Admin, Canada",
+      "text": "A holding company needed one home for its businesses in real estate, lending, construction and consulting.",
+      "points": [
+        "Multi-page corporate website",
+        "Click-to-edit admin for every page",
+        "Menus, footer, logo and colours all editable",
+        "Saved versions that can be restored"
+      ],
+      "stack": "HTML, CSS, JavaScript, PHP",
+      "link": "https://thecredencegroup.ca",
+      "image": "credence-group"
+    },
+    {
+      "id": "vn-sms",
+      "name": "VN SMS",
+      "type": "Web apps",
+      "area": "Telecom / Verification",
+      "kind": "Web app",
+      "text": "Users needed instant virtual numbers from multiple countries to receive SMS verification codes without exposing their personal numbers.",
+      "points": [
+        "Live country and service catalogue with search",
+        "Instant purchase with automated pricing",
+        "Real-time code delivery to the dashboard",
+        "Pay-as-you-go wallet with bank and card top-up",
+        "Automatic refunds on timed-out orders"
+      ],
+      "stack": "FlutterFlow, Firebase, Cloud Functions, 5Sim API, Monnify",
+      "link": "https://vn-smscom.flutterflow.app",
+      "image": "vn-sms"
+    },
+    {
+      "id": "vad-hosting-portal",
+      "name": "VAD Hosting Portal",
+      "type": "Web apps",
+      "area": "Web hosting / Billing",
+      "kind": "Web app",
+      "text": "Manage hosting and domain clients, renewals, and payments without spreadsheets and manual reminders.",
+      "points": [
+        "Client onboarding and client portal",
+        "Package tracking with due dates",
+        "Automatic reminder emails with invoices",
+        "Payment confirmation with auto-emailed receipts"
+      ],
+      "stack": "HTML, CSS, JavaScript, Supabase, Resend",
+      "link": "https://hosting.vastagencydigitals.com.ng",
+      "image": "vad-hosting"
+    },
+    {
+      "id": "my-naija-life",
+      "name": "My Naija Life",
+      "type": "Web apps",
+      "area": "Gaming / Entertainment",
+      "kind": "3D browser game (PC and mobile)",
+      "text": "An immersive 3D life simulation rooted in everyday Nigerian life, playable in any browser with no install.",
+      "points": [
+        "3D open world across 9 real neighbourhoods",
+        "Walk-in interiors for homes, banks, hospitals, and more",
+        "16 NPCs with personalities, memory, and relationships",
+        "Full in-game phone OS with chat, social, and banking",
+        "Cloud saves, user accounts, and admin dashboard"
+      ],
+      "stack": "JavaScript, 3D WebGL, Supabase, GitHub Pages",
+      "link": "https://thetechguydev.github.io/my-naija-life/",
+      "image": "my-naija-life"
+    },
+    {
+      "id": "saashub",
+      "name": "SaaSHub",
+      "type": "Web apps",
+      "area": "Business automation",
+      "kind": "Web SaaS",
+      "text": "Businesses were running sales, staff, finance, and customer support across disconnected tools.",
+      "points": [
+        "CRM, customer acquisition, and multi-branch support",
+        "WhatsApp business inbox with auto-replies and broadcasts",
+        "Staff, attendance, leave, finance, and inventory",
+        "Projects, tasks, documents, and support tickets",
+        "Email marketing, social media, and analytics"
+      ],
+      "stack": "React, TypeScript, Tailwind CSS, Supabase",
+      "link": "",
+      "image": "saashub"
+    },
+    {
+      "id": "nexertrade",
+      "name": "NexerTrade",
+      "type": "Web apps",
+      "area": "Fintech / Crypto trading",
+      "kind": "Web SaaS",
+      "text": "An automated crypto futures trading bot that users connect safely to their own exchange accounts.",
+      "points": [
+        "Users connect their own Bybit API keys",
+        "Signal engine scanning 70 pairs",
+        "Multi-timeframe confluence scoring and market detection",
+        "ATR-based stop loss and take profit on the exchange",
+        "Live trading dashboard with real-time updates"
+      ],
+      "stack": "Python, Flask, CCXT, PostgreSQL, Socket.IO, Railway",
+      "link": "",
+      "image": ""
+    }
+  ],
+  "pages": [
+    {
+      "slug": "",
+      "nav": "Home",
+      "title": "Vast Agency Digitals | Websites, web apps and mobile apps",
+      "description": "We design and build websites, web apps and mobile apps for businesses in Africa, Europe and North America. See the products we have shipped.",
+      "sections": [
+        {
+          "type": "hero",
+          "title": "Websites and apps that build lasting impressions",
+          "text": "We design, build and look after digital products for businesses in Africa, Europe and North America.",
+          "button": "Start a Project",
+          "link": "contact-us",
+          "button2": "See Our Work",
+          "link2": "project",
+          "projects": [
+            "credence-design-build",
+            "schatzapp",
+            "innovate-and-flourish",
+            "vast-school",
+            "credencehub"
+          ]
+        },
+        {
+          "type": "services",
+          "title": "What we do",
+          "items": [
+            {
+              "title": "Websites",
+              "text": "Business websites designed around your brand, fast on every phone, with an admin so you can change the words and pictures yourself."
+            },
+            {
+              "title": "Web apps and SaaS",
+              "text": "Dashboards, portals, booking and billing systems that replace spreadsheets and manual work. Built end to end, from database to launch."
+            },
+            {
+              "title": "Mobile apps",
+              "text": "iOS and Android apps with sign-in, payments, chat and notifications, plus the admin panel that runs them."
+            },
+            {
+              "title": "Branding and design",
+              "text": "Logos, brand identity, social media designs and print-ready files that look like they belong to the same business."
+            },
+            {
+              "title": "Hosting and email",
+              "text": "Domains, web hosting and business email, set up and managed for you, with clear invoices and renewal reminders."
+            },
+            {
+              "title": "Website care",
+              "text": "Updates, backups, security checks and new designs every month, on one simple plan."
+            }
+          ]
+        },
+        {
+          "type": "work",
+          "title": "More of our work",
+          "projects": [
+            "kings-chat",
+            "the-credence-group",
+            "shifty",
+            "my-naija-life"
+          ],
+          "button": "View all projects",
+          "link": "project"
+        },
+        {
+          "type": "steps",
+          "title": "How a project runs",
+          "items": [
+            {
+              "title": "Tell us the goal",
+              "text": "A short call or chat about what you need, who it is for and when you need it."
+            },
+            {
+              "title": "Get a clear quote",
+              "text": "You see the scope, the price and the timeline before any work starts."
+            },
+            {
+              "title": "Watch it take shape",
+              "text": "You get a private preview link and approve the design before it goes live."
+            },
+            {
+              "title": "Launch and keep going",
+              "text": "We put it live, show you how to manage it and stay available for support."
+            }
+          ]
+        },
+        {
+          "type": "agency",
+          "title": "Your Clients Need an App. We Build It Under Your Brand.",
+          "text": "We work as your white-label development team for web apps, SaaS platforms, mobile apps, and websites. NDA by default, fast delivery, and you stay the face to your client.",
+          "button": "Let's Talk",
+          "link": "contact-us"
+        },
+        {
+          "type": "talk",
+          "title": "Tell us what you want to build",
+          "text": "Send a message on WhatsApp or by email. You get a reply from the person who will build it.",
+          "whatsapp": "Chat on WhatsApp",
+          "button": "Contact Us",
+          "link": "contact-us"
+        }
+      ]
+    },
+    {
+      "slug": "services",
+      "nav": "Services",
+      "title": "Services | Vast Agency Digitals",
+      "description": "Website design, web apps and SaaS, mobile apps, branding, hosting and monthly website care.",
+      "sections": [
+        {
+          "type": "banner",
+          "title": "Our services",
+          "text": "From a first website to a full SaaS platform, designed and built by one team."
+        },
+        {
+          "type": "services",
+          "style": "full",
+          "title": "",
+          "items": [
+            {
+              "title": "Websites",
+              "text": "Business websites designed around your brand, fast on every phone, with an admin so you can change the words and pictures yourself."
+            },
+            {
+              "title": "Web apps and SaaS",
+              "text": "Dashboards, portals, booking and billing systems that replace spreadsheets and manual work. Built end to end, from database to launch."
+            },
+            {
+              "title": "Mobile apps",
+              "text": "iOS and Android apps with sign-in, payments, chat and notifications, plus the admin panel that runs them."
+            },
+            {
+              "title": "Branding and design",
+              "text": "Logos, brand identity, social media designs and print-ready files that look like they belong to the same business."
+            },
+            {
+              "title": "Hosting and email",
+              "text": "Domains, web hosting and business email, set up and managed for you, with clear invoices and renewal reminders."
+            },
+            {
+              "title": "Website care",
+              "text": "Updates, backups, security checks and new designs every month, on one simple plan."
+            }
+          ]
+        },
+        {
+          "type": "points",
+          "title": "What you can expect",
+          "items": [
+            {
+              "title": "Search basics included",
+              "text": "Page titles, descriptions, speed and structure set up so search engines can find you."
+            },
+            {
+              "title": "Works on every screen",
+              "text": "Checked on phones, tablets and computers before launch."
+            },
+            {
+              "title": "No hidden fees",
+              "text": "You approve the price first. Anything bought from a third party is billed at cost."
+            },
+            {
+              "title": "Support after launch",
+              "text": "We stay available, on a monthly plan or a separate quote."
+            }
+          ]
+        },
+        {
+          "type": "agency",
+          "title": "Your Clients Need an App. We Build It Under Your Brand.",
+          "text": "We work as your white-label development team for web apps, SaaS platforms, mobile apps, and websites. NDA by default, fast delivery, and you stay the face to your client.",
+          "button": "Let's Talk",
+          "link": "contact-us"
+        },
+        {
+          "type": "talk",
+          "title": "Tell us what you want to build",
+          "text": "Send a message on WhatsApp or by email. You get a reply from the person who will build it.",
+          "whatsapp": "Chat on WhatsApp",
+          "button": "Contact Us",
+          "link": "contact-us"
+        }
+      ]
+    },
+    {
+      "slug": "project",
+      "nav": "Projects",
+      "title": "Projects | Vast Agency Digitals",
+      "description": "Web apps, SaaS platforms, and mobile apps across fintech, proptech, edtech, telecom, and more. Built end to end, from database to app store, for…",
+      "sections": [
+        {
+          "type": "banner",
+          "title": "Products We've Designed, Built and Shipped",
+          "text": "Web apps, SaaS platforms, and mobile apps across fintech, proptech, edtech, telecom, and more. Built end to end, from database to app store, for clients in Africa, Europe, and North America.",
+          "stats": [
+            {
+              "number": "10+",
+              "label": "Products shipped"
+            },
+            {
+              "number": "9",
+              "label": "Industries served"
+            },
+            {
+              "number": "3",
+              "label": "Continents"
+            },
+            {
+              "number": "3",
+              "label": "Platforms: Web, iOS, Android"
+            }
+          ]
+        },
+        {
+          "type": "projects"
+        },
+        {
+          "type": "agency",
+          "title": "Your Clients Need an App. We Build It Under Your Brand.",
+          "text": "We work as your white-label development team for web apps, SaaS platforms, mobile apps, and websites. NDA by default, fast delivery, and you stay the face to your client.",
+          "button": "Let's Talk",
+          "link": "contact-us"
+        },
+        {
+          "type": "talk",
+          "title": "Tell us what you want to build",
+          "text": "Send a message on WhatsApp or by email. You get a reply from the person who will build it.",
+          "whatsapp": "Chat on WhatsApp",
+          "button": "Contact Us",
+          "link": "contact-us"
+        }
+      ]
+    },
+    {
+      "slug": "pricing",
+      "nav": "Pricing",
+      "title": "Pricing | Vast Agency Digitals",
+      "description": "Monthly retainer plans for your website, business email, designs and print jobs. Starter, Growth, Premium and Custom.",
+      "sections": [
+        {
+          "type": "banner",
+          "title": "Plans That Keep Your Business Running",
+          "text": "One simple monthly plan for your website, business email, designs and print jobs. No more guessing what things cost. You know exactly what you get every month."
+        },
+        {
+          "type": "plans",
+          "title": "Choose Your Monthly Plan",
+          "text": "Every plan is billed monthly. Anything that needs a purchase (domains, hosting, printing, ads, licences) is paid separately, so your plan only covers our time and skill.",
+          "items": [
+            {
+              "name": "Vast Starter",
+              "popular": false,
+              "text": "For small businesses that need their website and email looked after.",
+              "price": "₦250,000",
+              "per": "/month",
+              "points": [
+                "Website updates, backups and security checks",
+                "Uptime monitoring",
+                "Up to 5 content edits per month",
+                "Business email support",
+                "2 graphic designs per month",
+                "Response within 48 hours",
+                "Monthly report"
+              ],
+              "button": "Choose Starter"
+            },
+            {
+              "name": "Vast Growth",
+              "popular": true,
+              "text": "For growing brands that need regular updates and fresh designs.",
+              "price": "₦400,000",
+              "per": "/month",
+              "points": [
+                "Everything in Starter",
+                "Up to 12 content edits per month",
+                "1 new page or section per month",
+                "6 designs incl. print-ready files",
+                "8 social media post designs",
+                "Basic SEO and speed checks",
+                "24-hour response + priority WhatsApp"
+              ],
+              "button": "Choose Growth"
+            },
+            {
+              "name": "Vast Premium",
+              "popular": false,
+              "text": "For busy businesses that want a full digital team on call.",
+              "price": "₦600,000",
+              "per": "/month",
+              "points": [
+                "Everything in Growth",
+                "Unlimited small edits (fair use)",
+                "2 new pages or features per month",
+                "12 designs + print coordination",
+                "12 social posts designed and scheduled",
+                "Quarterly strategy call",
+                "Same-day response"
+              ],
+              "button": "Choose Premium"
+            },
+            {
+              "name": "Vast Custom",
+              "popular": false,
+              "text": "For bigger needs: apps, dashboards, several websites or dedicated hours.",
+              "price": "Custom quote",
+              "per": "Built around your business",
+              "points": [
+                "Web apps, mobile apps and dashboards",
+                "Multiple websites or brands",
+                "Set number of dedicated hours",
+                "Dedicated project manager",
+                "Flexible response times",
+                "Custom reporting"
+              ],
+              "button": "Request a Quote"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "title": "What Every Plan Does Not Cover",
+          "text": "Your plan pays for our work. Anything that has to be bought from a third party is billed to you separately, at cost, before we buy it. You always approve it first.",
+          "items": [
+            "Domain names and renewals",
+            "Hosting plans and renewals",
+            "Printing costs (paper, ink, delivery)",
+            "Paid plugins, themes and software licences",
+            "Ad spend on Facebook, Instagram or Google",
+            "Stock photos and premium fonts",
+            "SMS, bulk email and API credits"
+          ]
+        },
+        {
+          "type": "points",
+          "title": "Simple Rules, No Surprises",
+          "items": [
+            {
+              "title": "Pay Upfront",
+              "text": "Your plan is paid at the start of each month, on or before the 5th."
+            },
+            {
+              "title": "3-Month Minimum",
+              "text": "Plans start with a 3-month commitment so we can deliver real results."
+            },
+            {
+              "title": "No Rollover",
+              "text": "Unused tasks do not carry over to the next month."
+            },
+            {
+              "title": "Extra Work Quoted",
+              "text": "Anything outside your plan gets its own quote before we start."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Questions About the Plans",
+          "items": [
+            {
+              "q": "Can I change my plan later?",
+              "a": "Yes. You can upgrade at any time and the new plan starts immediately. Downgrades take effect from your next billing month."
+            },
+            {
+              "q": "What happens if I need more than my plan covers?",
+              "a": "We send you a quote for the extra work first. Nothing is added to your bill without your approval."
+            },
+            {
+              "q": "Do you still handle my hosting, domain and printing?",
+              "a": "Yes, we manage all of it for you. The purchase cost itself (hosting, domain, printing) is billed separately at cost."
+            },
+            {
+              "q": "How do I pay?",
+              "a": "We send an invoice at the start of each month. You can pay by bank transfer on or before the 5th."
+            },
+            {
+              "q": "Can I cancel my plan?",
+              "a": "Yes. After the first 3 months, you can cancel by giving us 30 days notice."
+            },
+            {
+              "q": "I am an existing client. Do I have to subscribe?",
+              "a": "From January 2027, all ongoing support is handled through a monthly plan. One-off projects are still quoted separately."
+            }
+          ]
+        },
+        {
+          "type": "talk",
+          "title": "Not sure which plan fits you?",
+          "text": "Send us a message and we will recommend the right plan for your business.",
+          "whatsapp": "Chat on WhatsApp",
+          "button": "Contact Us",
+          "link": "contact-us"
+        }
+      ]
+    },
+    {
+      "slug": "about-us",
+      "nav": "About Us",
+      "title": "About Us | Vast Agency Digitals",
+      "description": "Vast Agency Digitals is a design and development agency in Lagos, Nigeria, led by Temidayo Hassan.",
+      "sections": [
+        {
+          "type": "banner",
+          "title": "A Lagos agency that builds the whole thing",
+          "text": "Design, code, launch and the care that comes after."
+        },
+        {
+          "type": "text",
+          "title": "Who we are",
+          "text": [
+            "Vast Agency Digitals is a design and development agency in Lagos, Nigeria, led by Temidayo Hassan.",
+            "We build websites, web apps and mobile apps for businesses, and we host and look after them once they are live. Our work covers real estate, finance, education, telecoms, home services and entertainment, for clients in Africa, Europe and North America.",
+            "You deal directly with the people doing the work, so questions get real answers and nothing gets lost along the way."
+          ]
+        },
+        {
+          "type": "points",
+          "title": "How we work",
+          "items": [
+            {
+              "title": "Built end to end",
+              "text": "One team handles design, database, code, launch and support."
+            },
+            {
+              "title": "You stay in control",
+              "text": "Your website comes with an admin, so you can change words and pictures without calling a developer."
+            },
+            {
+              "title": "Previews before launch",
+              "text": "You see and approve the work before your customers do."
+            },
+            {
+              "title": "Your brand or ours",
+              "text": "We also work quietly behind other agencies as their development team."
+            }
+          ]
+        },
+        {
+          "type": "work",
+          "title": "Recent projects",
+          "projects": [
+            "credence-design-build",
+            "schatzapp",
+            "innovate-and-flourish",
+            "credencehub"
+          ],
+          "button": "View all projects",
+          "link": "project"
+        },
+        {
+          "type": "talk",
+          "title": "Tell us what you want to build",
+          "text": "Send a message on WhatsApp or by email. You get a reply from the person who will build it.",
+          "whatsapp": "Chat on WhatsApp",
+          "button": "Contact Us",
+          "link": "contact-us"
+        }
+      ]
+    },
+    {
+      "slug": "contact-us",
+      "nav": "Contact Us",
+      "title": "Contact Us | Vast Agency Digitals",
+      "description": "Start a project with Vast Agency Digitals. WhatsApp, call or email us in Lagos, Nigeria.",
+      "sections": [
+        {
+          "type": "banner",
+          "title": "Start a project",
+          "text": "Tell us what you need. We reply with questions, then a clear quote."
+        },
+        {
+          "type": "contact",
+          "title": "Send a message",
+          "whatsapp": "Chat on WhatsApp",
+          "form": {
+            "name": "Name",
+            "email": "Email",
+            "phone": "Phone (optional)",
+            "service": "What do you need?",
+            "other": "Something else",
+            "message": "Message",
+            "button": "Send message"
+          },
+          "choices": [
+            "Websites",
+            "Web apps and SaaS",
+            "Mobile apps",
+            "Branding and design",
+            "Hosting and email",
+            "Website care",
+            "White-label work for my agency"
+          ]
+        }
+      ]
+    }
+  ],
+  "posts": []
+}
