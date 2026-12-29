@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       MODE: ${{ inputs.mode }}
-      FTP_HOST: 59.qservers.net
+      FTP_HOST: 29.qservers.net
       MIRROR: >-
         --reverse --no-perms --delete --exclude "^\.well-known/" --exclude "^cgi-bin/"
         --exclude "^\.ftpquota$" --exclude "(^|/)error_log$"
