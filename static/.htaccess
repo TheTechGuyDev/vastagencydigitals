@@ -1,0 +1,46 @@
+Options -Indexes
+ErrorDocument 404 /404.html
+DirectoryIndex index.html
+
+# Every rule here is limited to the main website, so a subdomain whose folder sits inside this one is not affected
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(www\.)?vastagencydigitals\.com\.ng$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^(?!\.well-known/) https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Addresses from the old website
+RewriteCond %{HTTP_HOST} ^(www\.)?vastagencydigitals\.com\.ng$ [NC]
+RewriteRule ^pricing-2/?$ /pricing/ [L,R=301]
+RewriteCond %{HTTP_HOST} ^(www\.)?vastagencydigitals\.com\.ng$ [NC]
+RewriteRule ^team/?$ /about-us/ [L,R=301]
+RewriteCond %{HTTP_HOST} ^(www\.)?vastagencydigitals\.com\.ng$ [NC]
+RewriteRule ^(blog|project-details)/?$ /project/ [L,R=301]
+RewriteCond %{HTTP_HOST} ^(www\.)?vastagencydigitals\.com\.ng$ [NC]
+RewriteRule ^services-details/?$ /services/ [L,R=301]
+RewriteCond %{HTTP_HOST} ^(www\.)?vastagencydigitals\.com\.ng$ [NC]
+RewriteRule ^home(-\d+)?/?$ / [L,R=301]
+
+# contact.php and admin/api.php are the only scripts that may be opened in a browser
+RewriteCond %{HTTP_HOST} ^(www\.)?vastagencydigitals\.com\.ng$ [NC]
+RewriteCond %{REQUEST_URI} !^/(contact|admin/api)\.php$
+RewriteRule \.(php|phtml|phar)$ - [F,NC]
+</IfModule>
+<Files "config.php">
+  Require all denied
+</Files>
+
+<IfModule mod_headers.c>
+# Pages, styles and scripts are checked for a newer version on every visit
+<FilesMatch "\.(html|css|js|json)$">
+  Header set Cache-Control "no-cache"
+</FilesMatch>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/webp "access plus 1 month"
+ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
