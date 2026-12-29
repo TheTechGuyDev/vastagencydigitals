@@ -33,7 +33,8 @@ export function createSite(data, assets, opts = {}) {
   const paras = t => lines(t).map(x => `<p>${esc(x)}</p>`).join('');
   const heading = (s, tag = 'h2') => s.title || s.text ? `<div class="head">${s.title ? `<${tag}>${esc(s.title)}</${tag}>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}</div>` : '';
   const btn = (label, slug, cls = '') => label && page(slug) ? `<a class="btn ${cls}" href="${href(slug)}">${esc(label)}</a>` : '';
-  const waUrl = text => /^\d{8,15}$/.test(site.whatsapp || '') ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text || site.whatsappText || '')}` : '';
+  const waNumber = String(site.whatsapp || '').replace(/\D/g, '');
+  const waUrl = text => /^\d{8,15}$/.test(waNumber) ? `https://wa.me/${waNumber}?text=${encodeURIComponent(text || site.whatsappText || '')}` : '';
   const wa = (label, cls = '', text) => label && waUrl(text) ? `<a class="btn ${cls}" href="${esc(waUrl(text))}" target="_blank" rel="noopener">${esc(label)}</a>` : '';
   const tel = () => `<a href="tel:${esc(site.phone.replace(/[^+\d]/g, ''))}">${esc(site.phone)}</a>`;
   const mail = () => `<a href="mailto:${esc(site.email)}">${esc(site.email)}</a>`;
